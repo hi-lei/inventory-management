@@ -6,6 +6,8 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
+    reports: 'Reports',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +108,10 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: 'Submitted Orders',
+    leadTime: 'Lead Time',
+    eta: 'ETA',
+    days: 'days',
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -204,9 +210,38 @@ export default {
     shipped: 'Shipped',
     processing: 'Processing',
     backordered: 'Backordered',
+    submitted: 'Submitted',
     inStock: 'In Stock',
     lowStock: 'Low Stock',
     adequate: 'Adequate'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan and submit restock orders against your available budget',
+    budgetCard: {
+      title: 'Available Budget',
+      hint: 'Drag the slider to adjust your restocking budget'
+    },
+    summary: {
+      itemsRecommended: 'Items Recommended',
+      totalCost: 'Total Cost',
+      budgetRemaining: 'Budget Remaining'
+    },
+    table: {
+      title: 'Recommended Restock',
+      sku: 'SKU',
+      itemName: 'Item Name',
+      forecastedDemand: 'Forecasted Demand',
+      unitCost: 'Unit Cost',
+      recommendedQty: 'Recommended Qty',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
+    },
+    empty: 'Increase the budget to see restocking recommendations.',
+    placeOrder: 'Place Order',
+    orderPlaced: 'Order {orderNumber} submitted · ETA {days} days'
   },
 
   // Trends
